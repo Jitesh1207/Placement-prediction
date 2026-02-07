@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+kaggle
+torch 
+pydantic
+fastapi 
+pickle 
+config
